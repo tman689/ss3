@@ -1,0 +1,9 @@
+BÀI TẬP 7
+A = 11011001
+B = 10110101
+Kết quả của phép toán AND giữa A và B có bằng 10010001 không?
+
+A = 11011001
+AND
+B = 10110101
+A và B = 10010001

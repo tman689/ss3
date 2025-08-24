@@ -1,0 +1,9 @@
+BÀI TẬP 8
+A = 10101011
+B = 11010100
+Kết quả của phép toán OR giữa A và B có bằng 11111111 không?
+
+A = 10101011
+OR
+B = 11010100
+A OR B =11111111
